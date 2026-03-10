@@ -1,0 +1,23 @@
+# Python
+_pycache_/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+myenv/
+venv/
+env/
+.venv/
+
+# Django
+db.sqlite3
+
+# Windows system files
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Environment variables
+.env
